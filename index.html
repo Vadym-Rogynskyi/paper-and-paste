@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper &amp; Paste</title>
+<meta name="description" content="Wallpaper drawn to order. Pick a motif, tune the repeat, and hang it in a room before you commit the walls.">
+<meta property="og:title" content="Paper &amp; Paste">
+<meta property="og:description" content="Wallpaper drawn to order. Pick a motif, tune the repeat, and hang it in a room before you commit the walls.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/paper-and-paste/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/paper-and-paste/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#A6335B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="w"><div class="p"><h1>Paper & Paste</h1><p style="margin-top:8px">Dress the wall on the right. Nothing dries until you say so.</p><h3>Motif</h3><div class="mt" id="mt"></div><h3>Colors</h3><div class="pa" id="pa"></div><h3>Scale</h3><input type="range" id="sz" min="40" max="240" value="110" aria-label="Scale"><h3>Drop between strips</h3><input type="range" id="of" min="0" max="100" value="50" aria-label="Drop"><h3>Turn</h3><input type="range" id="rt" min="0" max="180" step="15" value="0" aria-label="Turn"><h3>Time of day</h3><input type="range" id="hr" min="0" max="100" value="25" aria-label="Time of day"><div class="b"><button id="rn">Try something else</button><button id="dl">Save the tile</button></div></div><svg id="ro" viewBox="0 0 1100 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Room with your wallpaper"></svg></section><section class="ca"><div><h2>How many rolls?</h2><p style="margin:12px 0 20px;max-width:46ch">Rolls are 0.53 by 10 metres. Bigger patterns waste more, because every strip has to line up with its neighbor.</p><label>Wall length, m<input type="number" id="a" value="9.5" min="1" max="60" step=".1"></label><label>Height, m<input type="number" id="b" value="2.5" min="1.5" max="6" step=".05"></label><label>Doors<input type="number" id="c" value="1" min="0" max="8"></label></div><div id="rl" aria-live="polite"></div></section><footer>Paper & Paste is a fictional wallpaper maker, made as a design concept. No rolls are sold.</footer>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
